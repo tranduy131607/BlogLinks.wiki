@@ -8,7 +8,7 @@ https://yinyangit.wordpress.com/2011/01/07/c-tim-hi%E1%BB%83u-v%E1%BB%81-lambda-
 https://yinyangit.wordpress.com/2011/03/27/net-c%C6%A1-b%E1%BA%A3n-v%E1%BB%81-expression-tree-c/
 https://yinyangit.wordpress.com/2011/05/30/linq-from-lambda-expression-to-linq/
 https://yinyangit.wordpress.com/2011/06/11/linq-and-deferred-execution/
-LinQ Pad:
+LinQ Pad tool:
          https://yinyangit.wordpress.com/2011/08/17/huong-dan-su-dung-linqpad/
          https://yinyangit.wordpress.com/2011/08/18/linpad-huong-dan-tao-class-va-chay-c-sharp-program/
 Docs: https://github.com/mylxiaoyi/csharp4/blob/master/C%23%204.0%20in%20a%20Nutshell%20-%20The%20Definitive%20Reference%2C%20Fourth%20Edition%20Jan%202010.pdf
