@@ -11,3 +11,5 @@ https://yinyangit.wordpress.com/2011/06/11/linq-and-deferred-execution/
 LinQ Pad:
          https://yinyangit.wordpress.com/2011/08/17/huong-dan-su-dung-linqpad/
          https://yinyangit.wordpress.com/2011/08/18/linpad-huong-dan-tao-class-va-chay-c-sharp-program/
+Docs: https://github.com/mylxiaoyi/csharp4/blob/master/C%23%204.0%20in%20a%20Nutshell%20-%20The%20Definitive%20Reference%2C%20Fourth%20Edition%20Jan%202010.pdf
+      http://bedford-computing.co.uk/learning/wp-content/uploads/2015/10/Oreilly.Csharp.5.0.in_.a.Nutshell.5th.Edition.June_.2012.pdf
