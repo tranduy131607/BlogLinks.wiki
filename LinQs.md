@@ -1,0 +1,13 @@
+https://yinyangit.wordpress.com/tag/linq/
+https://yinyangit.wordpress.com/2011/08/13/linq-to-sql-entity-class-mapping-database-table-and-relationship/
+https://yinyangit.wordpress.com/2011/08/20/linq-su-dung-inner-join-csharp/
+https://yinyangit.wordpress.com/2011/08/23/linq-su-dung-group-join-va-outer-join-left-join-right-join/
+https://yinyangit.wordpress.com/2011/08/21/linq-vi-du-ve-multiple-inner-join-csharp/
+https://yinyangit.wordpress.com/2011/08/21/linq-su-dung-group-by/
+https://yinyangit.wordpress.com/2011/01/07/c-tim-hi%E1%BB%83u-v%E1%BB%81-lambda-expression/
+https://yinyangit.wordpress.com/2011/03/27/net-c%C6%A1-b%E1%BA%A3n-v%E1%BB%81-expression-tree-c/
+https://yinyangit.wordpress.com/2011/05/30/linq-from-lambda-expression-to-linq/
+https://yinyangit.wordpress.com/2011/06/11/linq-and-deferred-execution/
+LinQ Pad:
+         https://yinyangit.wordpress.com/2011/08/17/huong-dan-su-dung-linqpad/
+         https://yinyangit.wordpress.com/2011/08/18/linpad-huong-dan-tao-class-va-chay-c-sharp-program/
